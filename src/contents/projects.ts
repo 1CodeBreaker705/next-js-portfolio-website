@@ -9,6 +9,22 @@ export const projects:Project[] = [
         image: '/projects/My-Portfolio-Website.png',
       },
       {
+        title: 'Quiz Royale',
+        description: 'A real-time multiplayer quiz platform supporting 1–16 players, where users can practice a wide range of computer science topics and challenge others in competitive quiz battles.',
+        technologies: ['Java 25', 'Spring Boot', 'WebSockets (STOMP)', 'React', 'TypeScript', 'PostgreSQL', 'Docker'],
+        githubLink: 'https://github.com/1CodeBreaker705/Quiz-Royale',
+        demoLink: 'https://quiz-royale-pied.vercel.app/auth',
+        image: '/projects/Quiz-Royale.png',
+      },
+      {
+        title: 'Snapbuy',
+        description: 'A production-style multi-vendor ecommerce platform that enables customers and merchants to manage products, orders, payments, and shopping workflows securely.',
+        technologies: ['React','Tailwind CSS', 'FastAPI', 'MongoDB', 'Razorpay', 'Cloudinary'],
+        githubLink: 'https://github.com/1CodeBreaker705/SnapBuy-Ecommerce-Website',
+        demoLink: 'https://snap-buy-ecommerce-website.vercel.app/',
+        image: '/projects/SnapBuy-Ecommerce-Website.png',
+      },
+      {
         title: 'Taskin',
         description: 'A full-stack task management app that lets users securely create, organize, and track their tasks with JWT authentication and a modern React interface.',
         technologies: ['React', 'Node.js','Express', 'MongoDB'],
@@ -23,14 +39,6 @@ export const projects:Project[] = [
         githubLink: 'https://github.com/1CodeBreaker705/Blogify-BlogWebsite',
         demoLink: 'https://blogify-blog-website.vercel.app/',
         image: '/projects/Blog-Website.png',
-      },
-      {
-        title: 'Snapbuy',
-        description: 'A production-style multi-vendor ecommerce platform that enables customers and merchants to manage products, orders, payments, and shopping workflows securely.',
-        technologies: ['React','Tailwind CSS', 'FastAPI', 'MongoDB', 'Razorpay', 'Cloudinary'],
-        githubLink: 'https://github.com/1CodeBreaker705/SnapBuy-Ecommerce-Website',
-        demoLink: 'https://snap-buy-ecommerce-website.vercel.app/',
-        image: '/projects/SnapBuy-Ecommerce-Website.png',
       },
       {
         title: 'EventHub',
